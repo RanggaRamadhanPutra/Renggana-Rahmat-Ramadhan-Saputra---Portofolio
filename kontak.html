@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Renggana Rahmat Ramadhan Saputra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="page-kontak">
+
+  <nav class="navbar">
+    <div class="nav-brand">RS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="kontak.html" class="active">Kontak</a></li>
+    </ul>
+    <a href="https://www.instagram.com/ranggarsptra" target="_blank" class="nav-social" title="Instagram">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <circle cx="17.5" cy="6.5" r="1.5"></circle>
+      </svg>
+    </a>
+    <div class="nav-toggle" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <main class="kontak-main">
+    <div class="container">
+      <div class="kontak-layout">
+
+        <div class="kontak-info">
+          <p class="kontak-eyebrow">Get in Touch</p>
+          <h1 class="kontak-title">Mari <em>Berkolaborasi</em></h1>
+          <p class="kontak-desc">Punya pertanyaan atau ingin berkolaborasi? Saya selalu terbuka untuk percakapan baru. Kirimkan pesan dan saya akan segera merespons!</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>ranggaramadhansptr@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Jakarta, Indonesia</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🎓</span>
+              <span>Universitas Muhammadiyah Prof Dr.hamka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="kontak-form-wrap">
+          <form class="kontak-form" action="https://formspree.io/f/xjgpoabb" method="POST">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkap Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-text">Kirim Pesan</span>
+              <span class="btn-icon">→</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Renggana Rahmat Ramadhan Saputra · Dibuat dengan ❤️ dan HTML/CSS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

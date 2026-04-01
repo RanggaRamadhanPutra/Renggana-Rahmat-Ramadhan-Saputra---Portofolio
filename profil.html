@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil — Renggana Rahmat Ramadhan Saputra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="page-profil">
+
+  <nav class="navbar">
+    <div class="nav-brand">RS</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profil.html" class="active">Profil</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <a href="https://www.instagram.com/ranggarsptra" target="_blank" class="nav-social" title="Instagram">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <circle cx="17.5" cy="6.5" r="1.5"></circle>
+      </svg>
+    </a>
+    <div class="nav-toggle" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <main class="profil-main">
+    <div class="profil-header">
+      <div class="profil-bg-shape"></div>
+      <div class="profil-photo-wrap">
+        <img src="rangga.jpeg" alt="Foto Profil" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+        <div class="img-placeholder large">AM</div>
+      </div>
+      <div class="profil-header-info">
+        <p class="profil-tag">Mahasiswa</p>
+        <h1 class="profil-name">Renggana Rahmat <em>Ramadhan Saputra</em></h1>
+        <p class="profil-nim">NIM: 2403015079</p>
+      </div>
+    </div>
+
+    <div class="container profil-body">
+
+      <div class="profil-section">
+        <div class="section-label">01</div>
+        <div class="section-content">
+          <h2>Informasi Akademik</h2>
+          <div class="info-table">
+            <div class="info-row">
+              <span class="info-key">Nama Lengkap</span>
+              <span class="info-val"> Renggana Rahmat Ramadhan Saputra</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">NIM</span>
+              <span class="info-val">2403015079</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">Jurusan</span>
+              <span class="info-val">Teknik Informatika</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">Semester</span>
+              <span class="info-val">4 (Lima)</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">IPK</span>
+              <span class="info-val">3.63 / 4.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profil-section">
+        <div class="section-label">02</div>
+        <div class="section-content">
+          <h2>Deskripsi Diri</h2>
+          <p class="bio-text">
+            Halo! Saya Renggana Rahmat Ramadhan Saputra, mahasiswa Teknik Informatika yang memiliki passion besar terhadap teknologi dan Cyber Security. Saya percaya bahwa teknologi yang baik bukan hanya soal fungsi, tapi juga soal pengalaman pengguna yang menyenangkan.
+          </p>
+          <p class="bio-text">
+            Saya aktif dalam kegiatan kampus, yaitu Uhamka Menyala. Di luar akademik, saya suka belajar hal baru, dan mengeksplorasi Cyber Security.
+          </p>
+        </div>
+      </div>
+
+      <div class="profil-section">
+        <div class="section-label">03</div>
+        <div class="section-content">
+          <h2>Hobi &amp; Minat</h2>
+          <div class="hobi-grid">
+            <div class="hobi-chip">🎨 Desain UI/UX</div>
+            <div class="hobi-chip">💻 Web Development</div>
+            <div class="hobi-chip">📚 Membaca</div>
+            <div class="hobi-chip">🎮 Gaming</div>
+            <div class="hobi-chip">📸 Fotografi</div>
+            <div class="hobi-chip">🎵 Musik</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profil-section">
+        <div class="section-label">04</div>
+        <div class="section-content">
+          <h2>Cita-cita</h2>
+          <div class="cita-card">
+            <span class="cita-icon">🚀</span>
+            <div>
+              <h3>Cyber Security & Software Engineer</h3>
+              <p>Saya bercita-cita menjadi seorang software engineer profesional yang mampu membangun produk digital berdampak besar bagi masyarakat Indonesia, sekaligus menjadi technopreneur yang menciptakan lapangan kerja.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Renggana Rahmat Ramadhan Saputra · Dibuat dengan ❤️ dan HTML/CSS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

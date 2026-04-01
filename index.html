@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renggana Rahmat Ramadhan Saputra — Portfolio Mahasiswa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="page-home">
+
+  <nav class="navbar">
+    <div class="nav-brand">RS</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <a href="https://www.instagram.com/ranggarsptra" target="_blank" class="nav-social" title="Instagram">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <circle cx="17.5" cy="6.5" r="1.5"></circle>
+      </svg>
+    </a>
+    <div class="nav-toggle" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-bg-shape shape1"></div>
+    <div class="hero-bg-shape shape2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Selamat Datang di Portfolio</p>
+      <h1 class="hero-title">Renggana Rahmat<br /><em>Ramadhan Saputra</em></h1>
+      <p class="hero-sub">Mahasiswa Teknik Informatika · Pemikir Kreatif · Cyber Security</p>
+      <div class="hero-cta">
+        <a href="profil.html" class="btn-primary">Lihat Profil</a>
+        <a href="kontak.html" class="btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-frame">
+        <img src="rangga.jpeg" alt="Foto rangga" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+        <div class="img-placeholder">RS</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro-section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-card" data-delay="0">
+          <span class="card-icon">🎓</span>
+          <h3>Akademik</h3>
+          <p>Mahasiswa S1 Teknik Informatika yang passionate dalam mengamankan teknologi dan infrastruktur digital melalui Cyber Security.</p>
+        </div>
+        <div class="intro-card" data-delay="1">
+          <span class="card-icon">💡</span>
+          <h3>Minat & Kreativitas</h3>
+          <p>Tertarik di bidang Keamanan Jaringan, pengembangan web, dan desain visual yang berdampak.</p>
+        </div>
+        <div class="intro-card" data-delay="2">
+          <span class="card-icon">⚡</span>
+          <h3>Web Development</h3>
+          <p>Menguasai HTML, Masih belajar css, dan JavaScript untuk membangun pengalaman web yang modern.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Renggana Rahmat Ramadhan Saputra· Dibuat dengan ❤️ dan HTML/CSS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
